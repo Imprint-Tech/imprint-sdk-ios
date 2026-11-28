@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   automerge:
-    uses: Imprint-Tech/SecurityEngineering/.github/workflows/auto-merge-dependencies.yml@d91e7174ec9c52117dcebf9b61f10a2cfca9492e
+    uses: Imprint-Tech/SecurityEngineering/.github/workflows/auto-merge-dependencies.yml@305d3819276e871d7f0a3519bb442b3c08821f56
     with:
       manifest_allowlist: |
         Gemfile
